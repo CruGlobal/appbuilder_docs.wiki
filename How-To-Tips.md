@@ -26,3 +26,10 @@ Method 2:
 * In "File origin" field - select "Unicode (UTF-8)".
 * Click "Next >" button, select "Comma" checkbox, click "Finish" button.
 * Excel will display non-English characters properly.
+
+
+***
+
+### Data Collections Tips:
+When you add a Linked Field in a Data Collection, make sure the cursor is set in the parent Data Collection 
+![](https://github.com/appdevdesigns/testcases/blob/main/AppBuilder/IMG/dc.png)
